@@ -10,6 +10,11 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.55.0",
-    "@types/node": "^24.3.1"
+    "@types/node": "^24.3.1",
+    "allure-playwright": "^3.4.1",
+    "newman": "^6.2.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2"
   }
 }
